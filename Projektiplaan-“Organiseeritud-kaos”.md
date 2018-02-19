@@ -1,7 +1,3 @@
-# Projektiplaan “Organiseeritud kaos”
-
-***
-
 Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms). Etappe on kohaldatud vastavalt olukorra muutumisele. 
 
 # Iteratsioonid

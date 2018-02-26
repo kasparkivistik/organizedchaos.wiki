@@ -2,7 +2,7 @@
 
 ## User story'd
 Veebilehe kasutajana tahan näha kõiki märkmeid, et saada paremat ülevaadet.
-* Märkme mudeli loomine
+* Märkme mudeli loomine 
 * Andmebaasi setup - Kaspar
 
 Veebilehe kasutajana tahan luua uusi märkmeid, et oma tegevust organiseerida.
@@ -21,8 +21,8 @@ Veebilehe kasutajana tahan lisada kalendrisse tähtaegu, et need meeles hoida.
 * Tähtaegade mudeli loomine
 
 ### Tehtud töö raport
-Kaspar - projektifaili realiseerimine ja githubiga ühendamine; sisselogimise algus; andmebaasiga ühendamine
+Kaspar - spring projektifaili realiseerimine ja githubiga ühendamine; spring sequrity; andmebaasiga ühendamine
 Eliise - esilehe html
-Keit - routing; märkme esialgne funktsionaalsus
+Keit - routing; märkme esialgne funktsionaalsus; dokumentatsioon
 
 ### Probleemid

@@ -1,18 +1,18 @@
 # I iteratsioon
 
-## _User story_d ja _task_id
+## User story'd ja task'id
 Veebilehe kasutajana tahan näha kõiki märkmeid, et saada paremat ülevaadet.
-* Märkme mudeli loomine 
-* Andmebaasi setup - Kaspar 
+* Märkme mudeli loomine - Keit [25.03]
+* Andmebaasi setup - Kaspar [25.03]
 
 Veebilehe kasutajana tahan luua uusi märkmeid, et oma tegevust organiseerida.
-* 
+* Märkme kuvamine (ei salvesta andmebaasi?) - [4.03]
 
 Veebilehe kasutajana tahan muuta märget, et hoida seda 'up to date'.
-*
+* 
 
 Veebilehe kasutajana tahan kustutada märget, et oleks kuvatud ainult vajalikud märkmed.
-*
+* 
 
 Veebilehe kasutajana tahan näha  koos sündmustega kalendrit ühe kuu vaates, et paremini aega planeerida.
 * Kalendrimudeli loomine

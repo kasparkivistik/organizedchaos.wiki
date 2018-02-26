@@ -21,7 +21,7 @@ Veebilehe kasutajana tahan lisada kalendrisse tähtaegu, et need meeles hoida.
 * Tähtaegade mudeli loomine
 
 ### Tehtud töö raport
-Kaspar - spring projektifaili realiseerimine ja githubiga ühendamine; spring sequrity; andmebaasiga ühendamine
+Kaspar - spring projektifaili realiseerimine ja githubiga ühendamine; andmebaasiga ühendamine
 Eliise - esilehe html
 Keit - routing; märkme esialgne funktsionaalsus; dokumentatsioon
 

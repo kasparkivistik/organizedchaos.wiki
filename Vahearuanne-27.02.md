@@ -6,7 +6,7 @@ Veebilehe kasutajana tahan näha kõiki märkmeid, et saada paremat ülevaadet.
 * Andmebaasi setup - Kaspar [25.03]
 
 Veebilehe kasutajana tahan luua uusi märkmeid, et oma tegevust organiseerida.
-* Märkme kuvamine (ei salvesta andmebaasi?) - [4.03]
+* Märkme lisamine ja kuvamine - Eliise [4.03]
 
 Veebilehe kasutajana tahan muuta märget, et hoida seda 'up to date'.
 * 

@@ -21,9 +21,9 @@ Veebilehe kasutajana tahan lisada kalendrisse tähtaegu, et need meeles hoida.
 * Tähtaegade mudeli loomine - Eliise [9.03]
 
 ### Tehtud töö raport
-Kaspar - spring projektifaili realiseerimine ja githubiga ühendamine; andmebaasiga ühendamine
-Eliise - esilehe html
-Keit - routing; märkme esialgne funktsionaalsus; dokumentatsioon
+Kaspar - spring projektifaili realiseerimine ja githubiga ühendamine; andmebaasiga ühendamine.
+Eliise - esilehe html; analüüs.
+Keit - routing; märkme esialgne funktsionaalsus; dokumentatsioon.
 
 ### Probleemid
 Esialgu oli keeruline süsteemi hallata ja tundma õppida. Java kirjutamine on uus ja nõuab palju aega. Muidu tiimi koostöö sujub hästi.

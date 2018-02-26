@@ -1,9 +1,9 @@
 # I iteratsioon
 
-## User story'd
+## _User story_d ja _task_id
 Veebilehe kasutajana tahan näha kõiki märkmeid, et saada paremat ülevaadet.
 * Märkme mudeli loomine 
-* Andmebaasi setup - Kaspar
+* Andmebaasi setup - Kaspar 
 
 Veebilehe kasutajana tahan luua uusi märkmeid, et oma tegevust organiseerida.
 * 
@@ -26,3 +26,4 @@ Eliise - esilehe html
 Keit - routing; märkme esialgne funktsionaalsus; dokumentatsioon
 
 ### Probleemid
+Esialgu oli keeruline süsteemi hallata ja tundma õppida. 

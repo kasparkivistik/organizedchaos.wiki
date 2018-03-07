@@ -8,12 +8,12 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 * Veebilehe kasutaja näeb eelnevalt lisatud tähtaegasid kalendris.
 ### II iteratsioon - Veebilehe tegemine, Backend ja Frontend liidestus
 * Tava- ja administraatoriõigustega kasutajad
-* Veebilehe kasutaja saab registreeruda kasutajaks ja sisse logida.
-* Registreerumise sidumine Facebookiga.
+* Veebilehe kasutaja saab sisse logida.
 * Kasutaja tehtud muudatused salvestatakse ning kuvatakse järgmisel sisselogimisel samas seisus.
 * Google Calendariga sidumine
 * Front-end arendus
 ### III iteratsioon - pisiasjad
+* Registreerumise sidumine Facebookiga.
 * Veebilehe lõplik kujundus
 * Lisafunktsionaalsused
 

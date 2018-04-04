@@ -1,1 +1,1 @@
-![Burndown chart](https://ibb.co/dh2vcH)
+![Burndown chart](https://preview.ibb.co/eFcTxH/Screen_Shot_2018_04_04_at_11_13_48.png)

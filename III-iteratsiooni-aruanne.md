@@ -4,6 +4,11 @@ Idee: Märkmete tegemine ja kalendrisse sündmuste märkimine kõik ühes rakend
 ## Tootetesti kokkuvõte
 * Tootetest viidi läbi Google keskkonnas.
 * Küsisime põhiliselt, milliseid rakendusi praegu kasutatakse ning kas nendega ollakse rahul.
+* Kõige populaarsemad kalendrid: Google Calendar ja iCalendar.
+* Märkmete tegemiseks ei ole rakendust, mida enamik kasutaks.
+* 92% vastanutest ei ole leidnud mugavat rakendust, kus oleksid mõlemad koos.
+* 85% vastanutest oleksid meie tootest huvitatud.
+
 
 ## III iteratsiooni plaan
 * Registreerumise sidumine Facebookiga.
@@ -19,3 +24,6 @@ Idee: Märkmete tegemine ja kalendrisse sündmuste märkimine kõik ühes rakend
 Jadadiagramm Note lisamisest
 
 ![Note_lisamine_diagramm](https://www.upload.ee/image/8445287/NoteLisamine.png)
+
+Tegevusdiagramm Sisselogimisest
+

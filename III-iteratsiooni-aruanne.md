@@ -27,3 +27,4 @@ Jadadiagramm Note lisamisest
 
 Tegevusdiagramm Sisselogimisest
 
+![Tegevusdiagramm](https://www.upload.ee/image/8445350/Tegevus.png)
